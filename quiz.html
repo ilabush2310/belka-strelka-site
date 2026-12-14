@@ -14,12 +14,12 @@
 <meta property="og:description" content="Шесть вопросов о том, какой результат вы хотите — без профессиональных терминов. В конце покажем подходящие эффекты и примеры работ.">
 <meta property="og:url" content="https://belka-strelka-nhk.ru/quiz.html">
 <meta property="og:image" content="https://belka-strelka-nhk.ru/img/quiz/3d.webp">
-<link rel="icon" href="favicon.ico">
-<link rel="icon" type="image/png" sizes="120x120" href="favicon-120.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+
+
+
 
 <style>
 /* Дизайн-система взята с основного сайта без изменений —
@@ -135,23 +135,21 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent-deep);outlin
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
+<link rel="stylesheet" href="winter.css">
+<link rel="icon" type="image/png" href="favicon-120.png?v=2">
+<link rel="apple-touch-icon" href="favicon-120.png">
 </head>
 <body>
 
 <header class="hdr">
   <div class="wrap hdr-in">
-    <a class="logo" href="/">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <path d="M18 22c-3-6-1-11 2-11s6 4 6 8z" fill="#E08A6B"/>
-        <path d="M46 22c3-6 1-11-2-11s-6 4-6 8z" fill="#E08A6B"/>
-        <ellipse cx="32" cy="34" rx="17" ry="16" fill="#E08A6B"/>
-        <ellipse cx="32" cy="41" rx="9" ry="7" fill="#FCF7F1"/>
-        <ellipse cx="25" cy="32" rx="4.4" ry="5" fill="#43302E"/>
-        <ellipse cx="39" cy="32" rx="4.4" ry="5" fill="#43302E"/>
-      </svg>
+    <a class="logo" href="index.html">
+      <img class="brand-squirrel" src="img/christmas-logo.png" alt="" width="50" height="50">
       Белка-Стрелка
     </a>
-    <a class="back" href="/">На сайт</a>
+    <button id="music" aria-label="Включить музыку" aria-pressed="false"><span aria-hidden="true">♫</span><b>Музыка</b></button>
+    <button id="snowSwitch" aria-label="Снег" aria-pressed="true" title="Включить или выключить снег">❄</button>
+    <a class="back" href="index.html">На сайт</a>
   </div>
 </header>
 
@@ -592,5 +590,7 @@ window.bsQuizStats = function(){
 };
 })();
 </script>
+<script src="season.js"></script>
+<script src="music.js"></script>
 </body>
 </html>
